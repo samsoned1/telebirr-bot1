@@ -1,8 +1,9 @@
+import os
 import re
 from telegram import Update
 from telegram.ext import Application, MessageHandler, ContextTypes, filters
 
-BOT_TOKEN = "8027197776:AAEPpbofCor2jd9IEeLMUkkFmN4hMaZiAXs"
+BOT_TOKEN = os.environ["BOT_TOKEN"]
 
 GROUP_ID = -1003553742203
 
